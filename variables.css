@@ -1,0 +1,17 @@
+:root{
+--color-primary:#2146D0;
+--color-primary-dark:#1637AE;
+--color-primary-light:#4E73F1;
+--color-accent:#E53935;
+--color-white:#FFFFFF;
+--color-bg:#F5F7FB;
+--color-text:#1B2430;
+--font-heading:'Poppins',sans-serif;
+--font-body:'Inter',sans-serif;
+--container:1280px;
+--section-space:140px;
+--radius-md:16px;
+--shadow-md:0 12px 30px rgba(0,0,0,.12);
+--transition:.35s ease;
+}
+/* File variables.css - sua cac bien tai day de doi mau va font cho toan website. */
